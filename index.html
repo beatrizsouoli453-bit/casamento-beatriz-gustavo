@@ -247,7 +247,30 @@ textarea{resize:vertical}
 <section class="section reveal" id="presentes">
   <div class="section-inner">
     <h2>Lista de presentes</h2>
-    <p>Preparamos uma lista com sugestões para nosso novo lar. Cada presente será recebido com muito carinho e gratidão.</p>
+    <p><p>
+  Nossa lista reúne algumas sugestões de presentes para quem deseja nos presentear e fazer parte desse momento tão especial.
+  <br><br>
+  Caso prefira, também será possível contribuir através do Pix, com o valor que desejar. O mais importante para nós é compartilhar esse dia tão esperado ao lado de pessoas queridas!
+</p>
+
+<div class="pix-box">
+  <h3>Um presente especial</h3>
+  <p>Nossa chave Pix:</p>
+
+  <div class="pix-key">
+    <span id="pixKey">beatrizsouoli453@gmail.com</span>
+
+    <button
+      type="button"
+      onclick="navigator.clipboard.writeText('beatrizsouoli453@gmail.com').then(() => {
+        this.innerText = 'Chave copiada!';
+        setTimeout(() => this.innerText = 'Copiar chave Pix', 2000);
+      })"
+    >
+      Copiar chave Pix
+    </button>
+  </div>
+</div>
     <p id="gifts-status" class="gift-status" aria-live="polite">Carregando nossa lista de presentes...</p>
     <div id="gifts-list" class="gift-grid"></div>
   </div>
